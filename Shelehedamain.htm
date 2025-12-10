@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя навігація</title>
+
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            background-color: #eef0f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .wrapper {
+            position: relative;
+            width: 500px;
+            height: 500px;
+        }
+
+        .hover-red    { background: rgba(255, 0, 0, 0.25); }
+        .hover-blue   { background: rgba(0, 115, 255, 0.25); }
+        .hover-green  { background: rgba(0, 200, 0, 0.25); }
+        .hover-yellow { background: rgba(255, 220, 0, 0.25); }
+
+        area:hover + .hover-circle {
+            opacity: 1;
+        }
+
+        img {
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <img src="menu_circles.png" usemap="#circlesMap" alt="Меню">
+
+    <map name="circlesMap">
+
+        <area shape="circle" coords="170,170,120" href="ShelehedaLab1.9.htm" title="Про мене">
+   
+        <area shape="circle" coords="330,170,120" href="ShelegedaLab05-3.htm" title="Мої посилання">
+     
+        <area shape="circle" coords="170,330,120" href="ShelehedaLab6-3.htm" title="Моя Батьківщина">
+          
+        <area shape="circle" coords="330,330,120" href="#" title="Пустий розділ">
+   
+
+    </map>
+</div>
+
+</body>
+</html>
